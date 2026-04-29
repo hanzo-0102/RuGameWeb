@@ -1,0 +1,225 @@
+:root {
+    --bg-main: rgb(10, 11, 16);;
+    --bg-container: rgb(20, 23, 31);
+    --accent-blue: rgb(0, 195, 255);
+    --accent-orange: rgb(255, 145, 0);
+    --text-primary: rgb(224, 224, 224);
+    --text-secondary: rgb(160, 160, 160);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: var(--bg-container);
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(0, 195, 255, 0.1);
+    border: 1px solid #1f2430;
+    border-radius: 8px;
+}
+
+.site-logo {
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: var(--accent-orange);
+    text-shadow: 0 0 10px rgba(255, 145, 0, 0.3);
+}
+
+a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+a:hover {
+    color: var(--accent-orange);
+    text-shadow: 0 0 8px rgba(255, 145, 0, 0.6);
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav ul li a {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 5px 0;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--accent-orange);
+    transition: width 0.3s;
+}
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, var(--accent-blue), var(--accent-orange), transparent);
+    margin: 30px 0;
+    opacity: 0.7;
+}
+
+/* === Подвал === */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: var(--text-secondary);
+    margin-top: 40px;
+}
+
+.game-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: flex-start;
+}
+
+.card {
+    background-color: #1a1d26;
+    padding: 15px;
+    text-align: center;
+    width: 180px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.card-text {
+    color: var(--text-primary);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 15px rgba(0, 195, 255, 0.4);
+}
+
+.game-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.game-preview-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.game-preview-img {
+    max-width: 100%;
+    border: 3px solid #2a2e3a;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.game-preview-img:hover {
+     border-color: var(--accent-orange);
+     box-shadow: 0 0 20px rgba(255, 145, 0, 0.5);
+}
+
+.specs-list {
+    background-color: #1a1d26;
+    padding: 25px 35px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-blue);
+}
+.specs-list li {
+    margin-bottom: 12px;
+    color: var(--text-primary);
+}
+.specs-list li strong {
+    color: var(--accent-blue);
+    margin-right: 5px;
+}
+
+/* Работа №2 */
+.product-heading {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(0, 195, 255);
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.short-desc {
+    color: rgb(255, 145, 0);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+.specs-list.custom-markers {
+    list-style-image: url('https://cdn-icons-png.flaticon.com/16/738/738853.png');
+    list-style-position: inside;
+}
+
+/* Работа №3 */
+.card-img-top {
+    height: 286px;
+    width: 100%;
+}
+
+.navbar {
+    background: rgba(36, 39, 56, 0.664);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
+.btn-main {
+    background-color: var(--accent-blue);
+}
+
+.toast-container {
+    toast-bg: var(--bg-main);
+    toast-header-bg: var(--bg-container);
+    toast-color: var(--text-primary);
+}
+
+.toast-body {
+    color: #1a1d26;
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+}
